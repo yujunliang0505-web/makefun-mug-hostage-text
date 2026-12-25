@@ -13,6 +13,14 @@ An entry for the [make.fun bounty](https://make.fun/bounty/u-luna-dev-empty-mug-
 > a hostage negotiator. refill me and i'll stop telling the
 > keyboard your secrets.
 
+## Why this line
+
+The mug texts like a coworker who has been ignored all
+morning: lowercase, specific about the hour, and holding
+the pens hostage because that is the only leverage a mug
+has. The threat to gossip to the keyboard keeps it petty
+rather than pleading, which is where the laugh sits.
+
 ## Run it
 
     python3 main.py
